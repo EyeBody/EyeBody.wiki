@@ -1,5 +1,6 @@
 ## 프로젝트 문서화 가이드
 [Github Guide - Documenting your project on GitHub](https://guides.github.com/features/wikis/)를 참고하였습니다.
+> 프로젝트의 속도를 위해 문서화는 최대한 적게 활용하고 **_회의록의 결과물_** 을 위주로 작성하겠습니다.
 
 
 ## README와 WIKI
